@@ -1,0 +1,133 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mr. Cacao | Gourmeteria em São José do Rio Preto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,500;0,800;1,500&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2a1710;--noite:#1b0e09;--placa:#f2b61e;--creme:#fbf3e3;--choc:#6b3a22;--txt:#2a1710}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Work Sans",sans-serif;color:var(--txt);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Besley,serif;line-height:1.08;font-weight:800}
+.w{padding:0 22px;max-width:1100px;margin:0 auto}
+section{padding:72px 0}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--placa);color:var(--noite);font-weight:700;text-decoration:none;border:3px solid var(--noite);box-shadow:4px 4px 0 var(--noite);border-radius:6px}
+.eyebrow{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+/* topo */
+.topo{background:var(--cacau);color:var(--creme);padding:0}
+.topo .foto{background:var(--placa)}
+.topo .foto img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:50% 62%}
+.topo .tx{padding:40px 22px 56px}
+.topo .eyebrow{color:var(--placa)}
+.topo h1{font-size:clamp(46px,14vw,92px);margin:14px 0 18px}
+.topo h1 em{font-style:italic;font-weight:500;color:var(--placa)}
+.topo p{max-width:30em;color:#ecd9bd;margin-bottom:28px}
+.topo .bt{border-color:var(--placa);box-shadow:4px 4px 0 #000}
+.faixa{background:var(--placa);color:var(--noite);padding:18px 22px;text-align:center;font-weight:700}
+.faixa b{font-family:Besley,serif;font-size:28px;margin-right:8px}
+@media(min-width:900px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto;min-height:640px}.topo .tx{align-self:center;padding:60px max(40px,6vw)}}
+/* vitrine */
+h2{font-size:clamp(34px,9vw,58px);margin:10px 0 14px}
+.lead{max-width:34em;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:3px solid var(--noite);box-shadow:7px 7px 0 var(--choc);border-radius:6px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.card .pic img{width:100%;aspect-ratio:4/4.3;object-fit:cover}
+.cb{padding:20px 20px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cb h3{font-size:26px}.cb .bt{margin-top:auto;box-shadow:3px 3px 0 var(--noite)}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.card:last-child:nth-child(odd) .pic{flex:1}.card:last-child:nth-child(odd) .cb{flex:1;justify-content:center}.card:last-child:nth-child(odd) .pic img{height:100%}}
+/* casa */
+.casa{background:var(--noite);color:var(--creme)}
+.casa .eyebrow{color:var(--placa)}
+.casa .fotos{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:30px}
+.casa .fotos img{width:100%;border-radius:6px;object-fit:cover}
+.casa .fotos .a img{aspect-ratio:16/10}.casa .fotos .b img{aspect-ratio:4/5;object-position:50% 40%}
+.casa p{color:#ecd9bd;max-width:34em}
+.casa .end{margin-top:22px;font-weight:700;color:var(--placa)}
+@media(min-width:800px){.casa .fotos{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.g img{width:100%;height:100%;object-fit:cover;border-radius:6px;aspect-ratio:1/1}
+.g0,.g5{grid-column:1/-1}.g0 img,.g5 img{aspect-ratio:16/10}
+@media(min-width:800px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.g0,.g5{grid-column:span 2}}
+/* depoimentos */
+.dep{background:var(--placa)}
+.dep .rv{display:grid;gap:22px;margin-top:28px}
+blockquote{background:var(--creme);border:3px solid var(--noite);border-radius:6px;padding:26px 22px;box-shadow:6px 6px 0 var(--noite)}
+blockquote p{font-family:Besley,serif;font-size:20px;line-height:1.4}
+blockquote footer{margin-top:16px;font-size:14px;font-weight:700}
+@media(min-width:900px){.dep .rv{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--cacau);color:var(--creme)}
+.ped .eyebrow{color:var(--placa)}
+form{margin-top:26px;display:grid;gap:18px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px}legend{font-weight:700;margin-bottom:10px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:0 18px;border:2px solid #7b5238;border-radius:6px;background:transparent;color:var(--creme)}
+form label:has(input[type=checkbox]:checked){background:var(--placa);color:var(--noite);border-color:var(--placa);font-weight:700}
+form label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form input[type=text]{padding:0 14px;border-radius:6px;border:2px solid #7b5238;background:#fff;color:var(--noite)}
+[data-msg]{background:#3b2217;border-radius:6px;padding:14px 16px;color:#ecd9bd}
+form .bt{border-color:var(--placa);box-shadow:4px 4px 0 #000}
+/* duvidas */
+details{border-bottom:2px solid var(--noite);padding:6px 0}summary{font-weight:700;font-size:18px}details p{padding:4px 0 16px;max-width:36em}
+/* horario */
+.hor{background:var(--noite);color:var(--creme);padding-bottom:140px}
+.hor .eyebrow{color:var(--placa)}
+.hor ul{list-style:none;padding:0;margin:24px 0;max-width:460px}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #5a3a2a}
+.hor li b{color:var(--placa)}
+.hor a.bt{box-shadow:4px 4px 0 #000;border-color:var(--placa)}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .bt{width:100%}
+@media(min-width:900px){.fixo{display:none}}
+@media(max-width:900px){.hor{padding-bottom:110px}}
+</style></head><body>
+<header class="topo">
+ <div class="foto" data-entra="foto"><div class="pic"><img src="img/taca.jpg" alt="Taça com chocolate e chantilly" width="675" height="1200"></div></div>
+ <div class="tx">
+  <p class="eyebrow" data-abre="0">Gourmeteria · São José do Rio Preto</p>
+  <h1 data-abre="1">Mr. <em>Cacao</em></h1>
+  <p data-abre="2">Tortas, doces e bombons feitos para comer e para ver. Escolha o que quer e peça direto no WhatsApp.</p>
+  <div data-abre="3"><a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+ </div>
+</header>
+<div class="faixa"><b>4,8</b> no Google · 192 avaliações</div>
+<section id="vitrine"><div class="w">
+ <p class="eyebrow">A vitrine</p><h2>O que tem na Mr. Cacao</h2>
+ <p class="lead">Toque em pedir e a mensagem já sai pronta no WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="cards"><article class="card" data-entra="sobe"><div class="pic"><img src="img/torta.jpg" alt="Torta com cobertura" loading="lazy"></div><div class="cb"><h3>Torta com cobertura</h3><p>Torta com cobertura de chantilly, no capricho.</p><a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torta%20com%20cobertura.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/mini.jpg" alt="Doce com biscoito e creme" loading="lazy"></div><div class="cb"><h3>Doce com biscoito e creme</h3><p>Camadas de creme, biscoito e laços de chantilly.</p><a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Doce%20com%20biscoito%20e%20creme.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/caixa.jpg" alt="Caixa de bombons com laço" loading="lazy"></div><div class="cb"><h3>Caixa de bombons com laço</h3><p>Bombons na caixa com laço de fita, pronta para dar de presente.</p><a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caixa%20de%20bombons%20com%20la%C3%A7o.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/taca.jpg" alt="Taça com chocolate e chantilly" loading="lazy"></div><div class="cb"><h3>Taça com chocolate e chantilly</h3><p>Taça com chocolate, creme e chantilly polvilhado.</p><a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Ta%C3%A7a%20com%20chocolate%20e%20chantilly.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/bombons.jpg" alt="Bombons" loading="lazy"></div><div class="cb"><h3>Bombons</h3><p>Bombons em quadradinhos, do chocolate escuro ao branco.</p><a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bombons.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div>
+</div></section>
+<section class="casa"><div class="w">
+ <p class="eyebrow">A casa</p><h2>A placa amarela da Faria Lima</h2>
+ <p>Você acha a Mr. Cacao pela placa amarela, na Av. Brg. Faria Lima, 5866, Vila São Manoel.</p>
+ <div class="fotos"><div class="a" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Mr. Cacao" loading="lazy"></div></div><div class="b" data-entra="foto"><div class="pic"><img src="img/placa.jpg" alt="Placa Gourmeteria Mr. Cacao" loading="lazy"></div></div></div>
+ <p class="end">Av. Brg. Faria Lima, 5866 · Vila São Manoel</p>
+</div></section>
+<section><div class="w"><p class="eyebrow">Galeria</p><h2>De perto</h2><div class="gal"><div class="g g0"><img src="img/g-torta.jpg" alt="Torta com cobertura" loading="lazy"></div><div class="g g1"><img src="img/g-taca.jpg" alt="Taça com chocolate e chantilly" loading="lazy"></div><div class="g g2"><img src="img/g-mini.jpg" alt="Doce com biscoito e creme" loading="lazy"></div><div class="g g3"><img src="img/g-caixa.jpg" alt="Caixa de bombons com laço" loading="lazy"></div><div class="g g4"><img src="img/g-placa.jpg" alt="Placa da Mr. Cacao" loading="lazy"></div><div class="g g5"><img src="img/g-loja.jpg" alt="Fachada da Mr. Cacao" loading="lazy"></div></div></div></section>
+<section class="dep"><div class="w"><p class="eyebrow">Quem foi</p><h2>Quem deu 5 estrelas</h2><div class="rv"><blockquote data-entra="sobe"><p>“Comida maravilhosa e doces espetaculares de comer e ver.<br>Um atendimento muito cuidadoso.<br><br>Um dia comprei o almoço deles que veio muito bem servido e delicioso.<br>E no outro, comprei o mini bolo de sabor dois amores, que estava maravilhoso.”</p><footer>Beatriz B. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>“Atendimento maravilhoso, doces lindos, entremet de côco com manga e maracujá  foi uma experiência a parte”</p><footer>Elaine M. · 5 estrelas no Google</footer></blockquote><blockquote data-entra="sobe"><p>“Excelente atendimento, atendentes super educados! E a qualidade dos produtos muito boa e o recinto muito acolhedor e aconchegante! Música ambiente para aproveitar o momento. Amei tudo!”</p><footer>Ana Celia R. · 5 estrelas no Google</footer></blockquote></div></div></section>
+<section class="ped" id="pedido"><div class="w"><p class="eyebrow">Monte o pedido</p><h2>Escolha e envie</h2>
+<form data-pedido="5517981552357" data-oi="Oi, Mr. Cacao! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Torta" checked>Torta</label><label><input type="checkbox" value="Doce com biscoito e creme">Doce com biscoito e creme</label><label><input type="checkbox" value="Caixa de bombons">Caixa de bombons</label><label><input type="checkbox" value="Taça com chocolate">Taça com chocolate</label><label><input type="checkbox" value="Bombons">Bombons</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Mr. Cacao! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5517981552357" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w"><p class="eyebrow">Dúvidas</p><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha o item, toque em pedir e a mensagem sai pronta no WhatsApp da Mr. Cacao.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa pelo WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas vocês abrem?</summary><p>De segunda a sexta, a partir das 9h (segunda 9h30), até 18h30. Sábado 7h30 às 17h. Domingo 7h30 ao meio-dia.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá sim: Av. Brg. Faria Lima, 5866, Vila São Manoel, em São José do Rio Preto.</p></details>
+</div></section>
+<section class="hor"><div class="w"><p class="eyebrow">Horário e endereço</p><h2>Venha nos visitar</h2>
+<ul><li><span>Segunda</span><b>09:30 – 18:30</b></li><li><span>Terça a sexta</span><b>09:00 – 18:30</b></li><li><span>Sábado</span><b>07:30 – 17:00</b></li><li><span>Domingo</span><b>07:30 – 12:00</b></li></ul><p>Av. Brg. Faria Lima, 5866 · Vila São Manoel<br>São José do Rio Preto - SP · (17) 98155-2357</p><br>
+<a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<div class="fixo" id="fx"><a data-btn class="bt" href="https://wa.me/5517981552357?text=Oi%2C%20Mr.%20Cacao%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener("scroll",()=>document.getElementById("fx").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
